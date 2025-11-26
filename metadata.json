@@ -1,0 +1,7 @@
+{
+  "name": "AgroGest AI",
+  "description": "MVP de gerenciamento de fazendas com IA para diagnóstico de pragas e assistente agronômico.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
